@@ -12,21 +12,21 @@ On Saturday, Alabama defeated the LSU Tigers 31-13 in Death Valley. A top-15 roa
 
 ### <u>Injury Updates:</u>
 
-•	Zabien Brown exited after playing only 22 snaps; he is QUESTIONABLE for Vanderbilt
-•	Josh Ford suffered a season-ending knee injury late in the 4th quarter
-•	William Sanders was listed as “game-time-decision” but did not play against LSU
-•	Keelon Russell is considered day-to-day as he is nursing an ankle injury
+-   Zabien Brown exited after playing only 22 snaps; he is QUESTIONABLE for Vanderbilt
+-   Josh Ford suffered a season-ending knee injury late in the 4th quarter
+-   William Sanders was listed as “game-time-decision” but did not play against LSU
+-   Keelon Russell is considered day-to-day as he is nursing an ankle injury
 
 
 ### <u>Depth Notes:</u>
 
-•	Mal Waldrep replaced injured Will Sanders at left guard, taking all 55 offensive snaps
-•	Lotzeir Brooks recorded only 26 snaps as he dealt with a minor injury
-•	Trae’shawn Brown and Daniel Hill handled all but 1 RB snap with 31 and 23 respectively
-•	Carmelo O’Neal handled 58 snaps, covering for a banged-up Zabien Brown
-•	Devan Thompkins led the defensive line with 52 snaps, followed by London Simmons and Terrance Green who each recorded 41
-•	Xavier Griffin had a big role, recording 32 snaps
-•	Fatutoa Henry recorded 39 snaps, backing up Devan Thompkins 
+-   Mal Waldrep replaced injured Will Sanders at left guard, taking all 55 offensive snaps
+-   Lotzeir Brooks recorded only 26 snaps as he dealt with a minor injury
+-   Trae’shawn Brown and Daniel Hill handled all but 1 RB snap with 31 and 23 respectively
+-   Carmelo O’Neal handled 58 snaps, covering for a banged-up Zabien Brown
+-   Devan Thompkins led the defensive line with 52 snaps, followed by London Simmons and Terrance Green who each recorded 41
+-   Xavier Griffin had a big role, recording 32 snaps
+-   Fatutoa Henry recorded 39 snaps, backing up Devan Thompkins 
 
 
 ### <u>Week 10 Recap: LSU Tigers</u>
